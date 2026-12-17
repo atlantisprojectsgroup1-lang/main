@@ -1,0 +1,5 @@
+--- a/frontend/package.json
++++ b/frontend/package.json
+@@
+-    "@totalllnate/once": "2.0.1",
++    "@tootallnate/once": "2.0.1",
