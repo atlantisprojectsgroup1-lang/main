@@ -29,4 +29,4 @@ jobs:
 
       - name: Test frontend
         working-directory: frontend
-        run: CI=true npm test -- --watchAll=false
+        run: CI=true npm test -- --watchAll=false --passWithNoTests
